@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.hero {
+  width: 100%;
+  background-color: #03aed2;
+}
+.container {
+  max-width: 80%;
+  margin-top: 0;
+}
+.parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 0;
+}
+.typing {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+.laptop {
+  width: 300px;
+  height: 300px;
+}
+.virtual {
+  width: 300px;
+  height: 300px;
+}
+.together {
+  text-align: center;
+  width: 100%;
+}
+.about {
+  width: 70%;
+  margin: 0 auto;
+}
+.skill {
+  margin-bottom: 2rem;
+}
+.footer {
+  text-align: center;
+}
